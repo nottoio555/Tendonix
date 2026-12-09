@@ -24,7 +24,7 @@
 ## โครงสร้างโปรเจค
 
 ```
-CPE121/
+Tendonix/
 ├── public/              # รูปภาพโลโก้ และรูปท่าทางกายภาพ (phase1–phase5)
 ├── src/
 │   ├── components/      # CameraComponent, Questionnaire, RecoveryResult, PhysiotherapyPopup
